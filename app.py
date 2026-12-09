@@ -79,7 +79,7 @@ PAGE = """
   <span class="chip">Flask</span><span class="chip">Docker</span><span class="chip">Jenkins</span>
   <span class="chip">SonarQube</span><span class="chip">GitHub Webhooks</span><span class="chip">AWS EC2</span>
  </div>
- <footer>Built by Krunal Prajapati &bull; Deployed automatically by Jenkins</footer>
+ <footer>Built by Krunal Prajapati &bull; Deployed automatically by Jenkins on AWS</footer>
 </div></body></html>
 """
 
