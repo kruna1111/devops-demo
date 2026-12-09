@@ -8,4 +8,7 @@ def test_health():
 
 def test_home():
     client = app.test_client()
-    assert b"CI/CD Pipeline Demo" in client.get("/").data
+    response = client.get("/")
+    assert response.status_code == 200
+    assert b"DevOps Lab" in response.data
+    assert b"CI/CD Portfolio" in response.data
